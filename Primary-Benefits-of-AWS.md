@@ -1,6 +1,5 @@
-Primary Benefits of AWS
-————————————————————————
-
+Primary Benefits of AWS:
+-----------------------
 -   Common Personal Uses of Cloud Services
     -   Two of the main benefits are backup and sharing files across devices and people.
     -   The 2 benefits tie directly back to the concepts of Highly Availability and Fault Tolerance
