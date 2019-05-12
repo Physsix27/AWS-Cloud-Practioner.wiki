@@ -1,4 +1,4 @@
-S3 - Simple Storage Service
+S3 - Simple Storage Service:
 ————————————————————————————
 
 -	An online, bulk storage service that you can access from almost any device
