@@ -1,5 +1,5 @@
 S3 - Simple Storage Service:
--------------
+---------------------------
 -	An online, bulk storage service that you can access from almost any device
 -	It is AWS primary storage service
 -	You can store any type of file in S3
