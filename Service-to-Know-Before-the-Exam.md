@@ -1,6 +1,5 @@
-Services to Know for the Exam
-——————————————————————————————
-
+Services to Know Before the Exam:
+--------------------------------
 A.	Identity & Access Management 
 B.	Storage Service
 C.	Networking Service
