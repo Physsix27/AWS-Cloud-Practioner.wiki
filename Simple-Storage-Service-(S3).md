@@ -29,7 +29,7 @@ Standard-IA (Infrequent Access):
 -	Designed for objects that you do not access frequently 
 -	“eleven nine” 99.999999999& object durability 
 -	99,90% object availability
--	 Is less expensive then the standard storage
+-	 Is less expensive than the standard storage
 
 One Zone-IA (Infrequent Access):
 -------------------------------
@@ -41,7 +41,7 @@ Intelligent Tiering:
 --------------------
 -	“eleven nine” 99.999999999& object durability 
 -	99.90% object availability
--	Pricing depends in the assigned storage class
+-	Pricing depends on the assigned storage class
 
 Glacier:
 --------
@@ -51,7 +51,7 @@ Glacier:
 
 Object Durability:
 -----------------
--	Is the % over a one year time period that a file store in S3 will NOT be lost
+-	Is the % over a one year time period that a file stored in S3 will NOT be lost
 
 Object Availability:
 -------------------
@@ -63,7 +63,7 @@ Object Sharing:
 
 Object Lifecycle:
 ----------------
--	Set rules to automatically transfer objects between storage classes at defined time interval 
+-	Set rules to automatically transfer objects between storage classes at a defined time interval 
 
 Object Versioning:
 -----------------
@@ -72,7 +72,7 @@ Object Versioning:
 Benefits:
 ----------
 -	Durab;e, Reliable, Scalable
--	Security (offers 3 different kind of encryption
+-	Security (offers 3 different kinds of encryption
 -	Integrate with almost all other was services
 -	Easy to get data in and out of S3
 -	Robust admin and access management options available
