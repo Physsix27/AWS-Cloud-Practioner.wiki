@@ -18,6 +18,6 @@ Identity Access Management:
 	-	Permission to access various AWS service
 
 -	Roles
-	-	How different AWS services, such as EC2 and S3 are granted, permission to communicate and share data. The fact of hw AWS services are given permission to communicate with each other
+	-	How different AWS services, such as EC2 and S3 are granted, permission to communicate and share data. The fact of how AWS services are given permission to communicate with each other
 
 ￼
