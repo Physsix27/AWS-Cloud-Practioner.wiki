@@ -1,1 +1,1 @@
-Welcome to the AWS-Cloud-Practioner wiki!
+Welcome to the AWS Cloud Practioner wiki!
