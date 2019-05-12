@@ -1,6 +1,5 @@
 Introduction to Cloud Terminology:
 ---------------------------------
-
 -   High Availability
     -   Refers to the content of something being accessible when you attempt to access it. 
 
