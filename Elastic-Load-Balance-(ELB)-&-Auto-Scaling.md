@@ -3,7 +3,7 @@ Elastic Load Balance (ELB) & Auto Scaling:
 -   This are features of our networking and computer services
 
 What is Elastic Load Balance:
---------------------------------
+-----------------------------
     -   It evenly distributes traffic between EC2 instances that are associated with it
     -   A load balancer distributes incoming application traffic across multiple EC2 instances in multiple Availability Zones
     -   It increases the fault tolerant of your application
