@@ -1,0 +1,12 @@
+Services to Know Before the Exam:
+--------------------------------
+-   Identity & Access Management 
+-   Storage Service
+-   Networking Service
+-   Compute Service
+-   Elastic Load Balancing and Auto Scaling
+-   Content Delivery and DNS Services
+-   Monitoring and Logging Services 
+-   Notification Services
+-   Database Services
+-   Section Conclusion & Summary
